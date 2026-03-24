@@ -1,0 +1,155 @@
+/* Fuente estilo consola/terminal de Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+/* Fondo oscuro profundo */
+body {
+    font-family: 'Share Tech Mono', monospace;
+    background-color: #050505;
+    background-image: radial-gradient(circle at center, #151515 0%, #000000 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #e0e0e0;
+}
+
+/* Contenedor estilo panel de control */
+.contenedor-formulario {
+    background: #0a0a0a;
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid #00ff00;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.15), inset 0 0 10px rgba(0, 255, 0, 0.05);
+    width: 100%;
+    max-width: 400px;
+}
+
+.cabecera-form h1 {
+    margin-top: 0;
+    font-size: 26px;
+    color: #00ff00;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px rgba(0, 255, 0, 0.6);
+    letter-spacing: 2px;
+}
+
+.cabecera-form p {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Inputs de texto estilo terminal */
+.grupo-input {
+    margin-bottom: 25px;
+}
+
+.grupo-input label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    color: #00ff00;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.grupo-input input {
+    width: 100%;
+    padding: 14px;
+    background-color: #111;
+    border: 1px solid #333;
+    color: #00ff00;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: 'Share Tech Mono', monospace;
+    transition: all 0.3s ease;
+}
+
+/* Efecto al escribir (Foco) */
+.grupo-input input:focus {
+    border-color: #00ff00;
+    background-color: #000;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.4);
+    outline: none;
+}
+
+.grupo-input input::placeholder {
+    color: #335533;
+}
+
+/* Botón principal */
+button {
+    width: 100%;
+    background: transparent;
+    color: #00ff00;
+    padding: 15px;
+    border: 2px solid #00ff00;
+    border-radius: 4px;
+    font-size: 18px;
+    font-family: 'Share Tech Mono', monospace;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.1);
+}
+
+/* Al pasar el ratón, invertimos colores para el botón */
+button:hover {
+    background: #00ff00;
+    color: #000;
+    box-shadow: 0 0 25px rgba(0, 255, 0, 0.6);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Botón de volver (para la vista de resultados) */
+.btn-volver {
+    display: inline-block;
+    width: 100%;
+    background: transparent;
+    color: #00ff00;
+    padding: 15px;
+    border: 2px solid #00ff00;
+    border-radius: 4px;
+    font-size: 18px;
+    text-decoration: none;
+    text-align: center;
+    box-sizing: border-box;
+    font-family: 'Share Tech Mono', monospace;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.btn-volver:hover {
+    background: #00ff00;
+    color: #000;
+    box-shadow: 0 0 25px rgba(0, 255, 0, 0.6);
+}
+
+/* Texto de resultado */
+.resultado-texto {
+    color: #00ff00;
+    text-shadow: 0 0 8px rgba(0, 255, 0, 0.5);
+}
+
+/* Animación de entrada estilo encendido de monitor */
+.animacion-entrada {
+    opacity: 0;
+    transform: translateY(10px);
+    animation: encendidoSistema 0.6s ease-out forwards;
+}
+
+@keyframes encendidoSistema {
+    0% { opacity: 0; filter: brightness(0.5); }
+    100% { opacity: 1; transform: translateY(0); filter: brightness(1); }
+}
